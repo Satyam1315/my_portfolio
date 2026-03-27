@@ -1,0 +1,20 @@
+{
+  "$schema": "https://aka.ms/deploymentParameters-2-0#",
+  "version": "2.0",
+  "appName": "portfolio-backend",
+  "region": "us-east",
+  "env": {
+    "NODE_ENV": "production",
+    "MONGODB_URI": "",
+    "JWT_SECRET": "",
+    "CLIENT_URL": "",
+    "CLOUDINARY_CLOUD_NAME": "",
+    "CLOUDINARY_API_KEY": "",
+    "CLOUDINARY_API_SECRET": "",
+    "EMAIL_HOST": "",
+    "EMAIL_PORT": "587",
+    "EMAIL_USER": "",
+    "EMAIL_PASS": "",
+    "EMAIL_FROM": ""
+  }
+}

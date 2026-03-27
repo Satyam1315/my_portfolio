@@ -1,0 +1,10 @@
+{
+  "name": "portfolio-frontend",
+  "build": {
+    "command": "npm run build",
+    "publish": "dist"
+  },
+  "env": {
+    "VITE_API_URL": ""
+  }
+}
